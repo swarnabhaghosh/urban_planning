@@ -1,7 +1,7 @@
 # Urban Planning Research Tool
 
 🔗 **Live Demo**  
-https://urban-planning.streamlit.app/
+[https://urban-planning.streamlit.app/](https://urban-planning.streamlit.app/)
 ---
 
 ## 📌 About
